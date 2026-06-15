@@ -1,0 +1,193 @@
+,Test Case,Precondition,Test Steps,Equivalence Class,Boundary Values,Test Data for Equivalence Class,Test Data for Boundary Values,Expected Result ,Actual Result in Chrome 1280x720  ,Actual Result in Opera 1280x720,Jira Bug Link,,,,,,,,,,,,,,
+First name,,,,,,,,,,,,,,,,,,,,,,,,,
+1,"Verify that in the First Name field, a user can enter Latin letters.",User is on Order page.,"1. User enters Latin characters in the First name Field.
+2. User presses Tab key.",Valid: Latin characters,,Benjamin,,Entering Latin characters in First Name field is accepted.,Entering Latin characters in First Name field is accepted.,Entering Latin characters in First Name field is accepted.,,,,,,,,,,,,,,,
+2,"Verify that in the First Name field, a user cannot enter non-Latin letters.",User is on Order page.,"1. User enters non Latin characters in First Name field.
+2. User presses Tab key.",Invalid: non-Latin characters,,????,,Entering non-Latin characters in First name field is rejected,Entering non-Latin characters in First name field is rejected,Entering non-Latin characters in First name field is rejected,,,,,,,,,,,,,,,
+3,Verify that user can use spaces in First Name field,User is on Order page.,"1. User enters a name with a space in First Name field. 
+2. User presses Tab key.",Valid: spaces,,Mary Ann,,Entering a first name with a space is accepted.,Entering a first name with a space is accepted.,Entering a first name with a space is accepted.,,,,,,,,,,,,,,,
+4,Verify that user can use dashes in First Name field,User is on Order page.,"1. User enters a name with a dash in First Name field. 
+2. User presses Tab key.",Valid: dashes,,Mary-Ann,,Entering a first name with a dash is accepted.,Entering a first name with a dash is accepted.,Entering a first name with a dash is accepted.,,,,,,,,,,,,,,,
+5,Verify that user cannot use special characters in First Name field,User is on Order page.,"1. User enters a name with a special character in First Name field. 
+2. User presses Tab key.",Invalid: Special characters,,Too $hort,,Entering a first name with special characters is rejected.,Entering a first name with special characters is rejected.,Entering a first name with special characters is rejected.,,,,,,,,,,,,,,,
+6,Verify that user can enter a 2-15 character first name in the First Name field.,User is on Order page.,"1. User enters a name with between 2-15 characters in First Name field. 
+2. User presses Tab key.",Valid: 2-15 characters,"1, 2, 3, 14, 15, 16",Benjamin(8),"U (1), 
+Wu (2), 
+Ben (3)
+Yerachmiel-Ann (14)
+Yerachmiel-Anne (15)
+Yerachmiel-Annie (16)",Entering a first name with between 2-15 characters in the First Name field is accepted.,Entering a first name with between 2-15 characters in the First Name field is accepted.,Entering a first name with between 2-15 characters in the First Name field is accepted.,,,,,,,,,,,,,,,
+7,Verify that user cannot enter a first name with less than 2 characters in the First Name field. ,User is on Order page.,"1. User enters a name with less than 2 characters in First Name field. 
+2. User presses Tab key.",Invalid: less than 2 characters,"0, 1, 2",U (1),"""""(0)
+U (1), 
+Wu (2), ",Entering a first name with less than 2 character in the First Name field is rejected.,Entering a first name with less than 2 character in the First Name field is rejected.,Entering a first name with less than 2 character in the First Name field is rejected.,,,,,,,,,,,,,,,
+8,Verify that user cannot enter a first name with more than 15 characters in the First Name field. ,User is on Order page.,"1. User enters a name with more than 15 characters in First Name field. 
+2. User presses Tab key.",Invalid: more than 15 characters,"15, 16, 17",Katznellenboggen-Marcus (23),"Yerachmiel-Anne (15)
+Yerachmiel-Annie (16)
+Yerachmiela-Annie (17)",Entering a first name with more than 15 characters in the First Name field is rejected.,Entering a first name with more than 15 characters in the First Name field is rejected.,Entering a first name with more than 15 characters in the First Name field is rejected.,,,,,,,,,,,,,,,
+9,Verify that user cannot enter a number in the First Name field. ,User is on Order page.,"1. User enters a number in First Name field. 
+2. User presses Tab key.",Invalid: numbers,number,123,,Entering a number in the First Name field is rejected.,Entering a number in the First Name field is rejected.,Entering a number in the First Name field is rejected.,,,,,,,,,,,,,,,
+10,Verify user receives correct error message.,User is on Order page.,"1. User enters invalid input in First name field.
+2. User presses Tab key.",,,123,,"The error text is
+""Enter correct name"" and field turns red.","The error text is
+""Enter a valid name"" and field turns red.","The error text is
+""Enter a valid name"" and field turns red.",https://ben-bresky.atlassian.net/browse/S9T1-1?atlOrigin=eyJpIjoiZDQ0ZWYwOGVhNDlhNDUzYzlhYTU1YzcxOWZlZTgxOTgiLCJwIjoiaiJ9,,,,,,,,,,,,,,
+11,"Verify that user cannot click ""Next"" button without entering First Name","- User is on Order page.
+- All fields except First name, are populated with valid data.","1. First name field is left blank.
+2. User clicks ""Next"" button.",,,,,"Clicking ""Next"" button without entering First Name is rejected.","Clicking ""Next"" button without entering First Name is rejected.","Clicking ""Next"" button without entering First Name is rejected.",,,,,,,,,,,,,,,
+Last name,,,,,,,,,,,,,,,,,,,,,,,,,
+12,Verify that user can enter Latin characters in Last Name field.,User is on Order page.,"1. User enters Latin characters in the Last name Field.
+2. User presses Tab key.",Valid: Latin characters,,Benjaminson,,Entering Latin characters in Last Name field is accepted.,Entering Latin characters in Last Name field is accepted.,Entering Latin characters in Last Name field is accepted.,,,,,,,,,,,,,,,
+13,"Verify that in the Last name field, a user cannot enter non-Latin letters.",User is on Order page.,"1. User enters non Latin characters in Last name field.
+2. User presses Tab key.",Invalid: non-Latin characters,,?????,,Entering non-Latin characters in Last name field is rejected,Entering non-Latin characters in Last name field is rejected,Entering non-Latin characters in Last name field is rejected,,,,,,,,,,,,,,,
+14,Verify that user can use spaces in Last name field,User is on Order page.,"1. User enters a name with a space in Last name field. 
+2. User presses Tab key.",Valid: spaces,,Mary Ann,,Entering a Last name with a space is accepted.,Entering a Last name with a space is accepted.,Entering a Last name with a space is accepted.,,,,,,,,,,,,,,,
+15,Verify that user can use dashes in Last name field,User is on Order page.,"1. User enters a name with a dash in Last name field. 
+2. User presses Tab key.",Valid: dashes,,Mary-Ann,,Entering a Last name with a dash is accepted.,Entering a Last name with a dash is accepted.,Entering a Last name with a dash is accepted.,,,,,,,,,,,,,,,
+16,Verify that user cannot use special characters in Last name field,User is on Order page.,"1. User enters a name with a special character in Last name field. 
+2. User presses Tab key.",Invalid: Special characters,,$hort Dogg,,Entering a Last name with special characters is rejected.,Entering a Last name with special characters is rejected.,Entering a Last name with special characters is rejected.,,,,,,,,,,,,,,,
+17,Verify that user can enter a 2-15 character Last name in the Last name field.,User is on Order page.,"1. User enters a name with between 2-15 characters in Last name field. 
+2. User presses Tab key.",Valid: 2-15 characters,"1, 2, 3, 14, 15, 16",Benjamin(8),"U (1), 
+Wu (2), 
+Ben (3)
+Yerachmiel-Ann (14)
+Yerachmiel-Anne (15)
+Yerachmiel-Annie (16)",Entering a Last name with between 2-15 characters in the Last name field is accepted.,Entering a Last name with between 2-15 characters in the Last name field is accepted.,Entering a Last name with between 2-15 characters in the Last name field is accepted.,,,,,,,,,,,,,,,
+18,Verify that user cannot enter a Last name with less than 2 characters in the Last name field. ,User is on Order page.,"1. User enters a name with less than 2 characters in Last name field. 
+2. User presses Tab key.",Invalid: less than 2 characters,"0, 1, 2",U (1),"""""(0)
+U (1), 
+Wu (2), ",Entering a Last name with less than 2 character in the Last name field is rejected.,Entering a Last name with less than 2 character in the Last name field is rejected.,Entering a Last name with less than 2 character in the Last name field is rejected.,,,,,,,,,,,,,,,
+19,Verify that user cannot enter a Last name with more than 15 characters in the Last name field. ,User is on Order page.,"1. User enters a name with more than 15 characters in Last name field. 
+2. User presses Tab key.",Invalid: more than 15 characters,"15, 16, 17",Katznellenboggen-Marcus (23),"Yerachmiel-Anne (15)
+Yerachmiel-Annie (16)
+Yerachmiela-Annie (17)",Entering a Last name with more than 15 characters in the Last name field is rejected.,Entering a Last name with more than 15 characters is accepted.,Entering a Last name with more than 15 characters is accepted.,https://ben-bresky.atlassian.net/browse/S9T1-2?atlOrigin=eyJpIjoiYmExMGQ0YTA0ODkyNDgwMWJhYmFkZjgzMGUyZWNmNGEiLCJwIjoiaiJ9,,,,,,,,,,,,,,
+20,Verify that user cannot enter a number in the Last name field. ,User is on Order page.,"1. User enters a number in Last name field. 
+2. User presses Tab key.",,number,123,,Entering a number in the Last name field is rejected.,Entering a number in the Last name field is rejected.,Entering a number in the Last name field is rejected.,,,,,,,,,,,,,,,
+21,Verify user receives correct error message.,User is on Order page.,"1. User enters invalid input in Last name field.
+2. User presses Tab key.",,,123,,"The error text 
+""Enter a valid last name"" appears and field turns red.
+","The error text 
+""Enter a valid name"" appears and field turns red.","The error text 
+""Enter a valid name"" appear and field turns red.",https://ben-bresky.atlassian.net/browse/S9T1-3?atlOrigin=eyJpIjoiNjg5YzRlYjhjOGY4NDdhNjlmNmZlNTVhM2Q2YzJkMjkiLCJwIjoiaiJ9,,,,,,,,,,,,,,
+22,"Verify that user cannot click ""Next"" button without entering Last name","- User is on Order page.
+- All fields except Last name are populated with valid data.","1. Last name field is left blank.
+2. User clicks ""Next"" button.",,,,,"Clicking ""Next"" button without entering Last name is rejected.","Clicking ""Next"" button without entering Last name is rejected.","Clicking ""Next"" button without entering Last name is rejected.",,,,,,,,,,,,,,,
+Address,,,,,,,,,,,,,,,,,,,,,,,,,
+23,"Verify that in the Address field, a user can enter Latin characters.","- User is on Order page.
+","
+1. User enters Latin characters in Address field.
+2. User presses Tab key.",Valid: Latin characters,,Sesame,,Entering Latin characters is accepted.,Entering Latin characters is accepted.,Entering Latin characters is accepted.,,,,,,,,,,,,,,,
+24,"Verify that in the Address field, a user cannot enter non-Latin letters.","- User is on Order page.
+","
+1. User enters non-Latin Characters in Address field.
+2. User presses Tab key.",Invalid: non-Latin characters,,???????,,Entering non-Latin characters is rejected.,Entering non-Latin characters is rejected.,Entering non-Latin characters is rejected.,,,,,,,,,,,,,,,
+25,Verify that user can use spaces in Address field,"- User is on Order page.
+","1. User enters an address with a space in Address field. 
+2. User presses Tab key.",Valid: spaces,,Sesame Street,,Entering an address with a space is accepted.,Entering an address with a space is accepted.,Entering an address with a space is accepted.,,,,,,,,,,,,,,,
+26,Verify that user can use numbers in Address field,"- User is on Order page.
+","1. User enters an address with numbers in Address field. 
+2. User presses Tab key.",Valid: numbers,,123 Sesame Street,,Entering an address with numbers is accepted.,Entering an address with numbers is accepted.,Entering an address with numbers is accepted.,,,,,,,,,,,,,,,
+27,Verify that user can use dashes in Address field,"- User is on Order page.
+","1. User enters an address with dashes in Address field. 
+2. User presses Tab key.",Valid: dashes,,Stratford-upon-Avon,,Entering an address with dashes is accepted.,Entering an address with dashes is accepted.,Entering an address with dashes is accepted.,,,,,,,,,,,,,,,
+28,Verify that user can use dots in Address field,"- User is on Order page.
+","1. User enters an address with dots in Address field. 
+2. User presses Tab key.",Valid: dots,,E. 4th Street,,Entering an address with dots is accepted.,Entering an address with dots is accepted.,Entering an address with dots is accepted.,,,,,,,,,,,,,,,
+29,Verify that user can use commas in Address field,"- User is on Order page.
+","1. User enters an address with commas in Address field. 
+2. User presses Tab key.",Valid: commas,,"123 E. 4th Street, San Francisco",,Entering an address with commas is accepted.,Entering an address with commas is accepted.,Entering an address with commas is accepted.,,,,,,,,,,,,,,,
+30,Verify that user cannot use special characters in Address field,- User is on Order page.,"1. User enters an address with a special character
+2. User presses Tab key.",Invalid: Special characters,,$hort Dogg Street,,Entering an address with special characters is rejected.,Entering an address with special characters is rejected.,Entering an address with special characters is rejected.,,,,,,,,,,,,,,,
+31,Verify that user can enter 5–50 characters in the Address field.,"- User is on Order page.
+","1. User enters an address with between 5–50 characters in Address field. 
+2. User presses Tab key.",Valid: 5–50 characters,"4, 5, 6, 49, 50, 51",12345678 Katzenellenbogen Avenue New York City(46),"1234 (4)
+12345(5)
+123456(6)
+1234567 Katzenellenbogen Avenue New York City, NY(49)
+12345678 Katzenellenbogen Avenue New York City, NY(50)
+123456789 Katzenellenbogen Avenue New York City, NY(51)",Entering an address with between 5-50 characters is accepted.,Entering an address with between 5-49 characters is accepted but 50 characters is rejected.,Entering an address with between 5-49 characters is accepted but 50 characters is rejected.,https://ben-bresky.atlassian.net/browse/S9T1-5?atlOrigin=eyJpIjoiYTUwOWQ0MWRlYjFiNDdmMjhmYzU4ZDU5ODdmYzg1OWMiLCJwIjoiaiJ9,,,,,,,,,,,,,,
+32,Verify that user cannot enter less than 5 characters in the Address field.,User is on Order page.,"1. User enters an address with less than 5 characters in address field. 
+2. User presses Tab key.",Invalid: less than 5 characters,"0, 1, 3, 4, 5",Wu(2),"""""(0)
+1(1)
+123(3)
+12344)
+12345(5)
+",Entering an address with less than 5 characters in the Address field is rejected.,Entering an address with 1-4 characters is rejected but empty field (0) is accepted.,Entering an address with 1-4 characters is rejected but empty field (0) is accepted.,https://ben-bresky.atlassian.net/browse/S9T1-8?atlOrigin=eyJpIjoiZGRiZjE1ZWZiMjJmNGRkYmJiNjgyYjNmNzdlYjEwZDAiLCJwIjoiaiJ9,,,,,,,,,,,,,,
+33,Verify that user cannot enter more than 50 characters in the Address field.,User is on Order page.,"1. User enters a name with more than 50 characters in address field. 
+2. User presses Tab key.",Invalid: more than 50 characters,"50, 51, 52","123456 Katzenellenboggen Avenue, New York City, New York(56)","
+
+12345678 Katzenellenbogen Avenue New York City, NY (50)
+123456789 Katzenellenbogen Avenue New York City, NY (51)
+123456789 Katzenellenboggen Avenue New York City, NY (52)",Entering an address with more than 50 characters in the Last name field is rejected.,Entering an address with more than 50 characters in the Last name field is rejected.,Entering an address with more than 50 characters in the Last name field is rejected.,,,,,,,,,,,,,,,
+34,"Verify that spaces before an address
+are deleted when focus is removed.",- User is on Order page.,"1. User enters an address with a space before the text.
+2. User presses Tab key.",space trimmed before text ,,""" 123 Sesame Street""",,Spaces before an address are deleted when focus is removed.,Spaces before an address are deleted when focus is removed.,Spaces before an address are deleted when focus is removed.,,,,,,,,,,,,,,,
+35,"Verify that spaces after an address
+are deleted when focus is removed.","- User is on Order page.
+.","1. User enters an address with a space after the text.
+2. User presses Tab key.",space trimmed after text ,,"""123 Sesame Street """,,Spaces after an address are deleted when focus is removed.,Spaces after an address are deleted when focus is removed.,Spaces after an address are deleted when focus is removed.,,,,,,,,,,,,,,,
+36,Verify user receives correct error message.,"- User is on Order page.
+","1. User enters invalid input in address field.
+2. User presses Tab key.",,,187 Too $hort Avenue,,"The error text ""Enter a valid address"" appears and turns red.","The error text ""Enter a valid number"" appears  and turns red.","The error text ""Enter a valid number"" appears and turns red.",https://ben-bresky.atlassian.net/browse/S9T1-6?atlOrigin=eyJpIjoiMmRkOGNkOWEwNmYzNDNkYzgzNTczODYzMzBlYTE5YzgiLCJwIjoiaiJ9,,,,,,,,,,,,,,
+37,"Verify that user cannot click ""Next"" button without entering address.","- User is on Order page.
+- All fields except Address are populated with valid data.","1. Address field is left blank.
+2. User clicks ""Next"" button.",,,"""""",,"Clicking ""Next"" button without entering address is rejected.","Clicking ""Next"" button without entering address is accepted.","Clicking ""Next"" button without entering address is accepted.",https://ben-bresky.atlassian.net/browse/S9T1-7?atlOrigin=eyJpIjoiY2MzZjQ1MmVlZDE5NDc2N2E5NTk1MzE2MGIzYjc4YjYiLCJwIjoiaiJ9,,,,,,,,,,,,,,
+Subway station,,,,,,,,,,,,,,,,,,,,,,,,,
+38,Verify that user can select subway station from drop-down menu.,"- User is on Order page.
+","1. User clicks on subway station field
+2. User selects a subway station",,,,,List of selectable subway stations appear.,List of selectable subway stations appear.,List of selectable subway stations appear.,,,,,,,,,,,,,,,
+39,"Verify that when user types letter or number into subway station field, suggested options appear.","- User is on Order page.
+","1. User clicks on subway station field
+2. User types a letter or number matching a subway staion in the list",Existing LA subway station,,1st Street,,Entering a existant subway station is accepted.,Entering a existant subway station is accepted.,Entering a existant subway station is accepted.,,,,,,,,,,,,,,,
+40,"Verify that when user types letter or number, or character into subway station field that does not match any subways station in the list, no options appear.","- User is on Order page.
+","1. User clicks on subway station field
+2. User types a letter or number or character not matching a subway staion in the list",non-existing LA subway station,,Broadway,,Entering a non-existant subway station is not accepted.,Entering a non-existant subway station is not accepted.,Entering a non-existant subway station is not accepted.,,,,,,,,,,,,,,,
+41,Verify user receives correct error message.,"- User is on Order page.
+","1. User enters invalid input in subway station field.
+2. User presses Tab key.",,,Broadway,,"The error text ""Choose the station"" appears and turns red.","The error text ""Choose the station"" appears and turns red.","The error text ""Choose the station"" appears and turns red.",,,,,,,,,,,,,,,
+42,Verify that user cannot click Next button without selecting subway station,"- User is on Order page.
+- All other fields except subway station are populated with valid data.","1. Subway station field is left blank.
+2. User clicks ""Next"" button.",,,,,"Clicking ""Next"" button without selecting subway station is rejected.","Clicking ""Next"" button without selecting subway station is rejected.","Clicking ""Next"" button without selecting subway station is rejected.",,,,,,,,,,,,,,,
+Phone number,,,,,,,,,,,,,,,,,,,,,,,,,
+43,Verify user can enter phone number with + symbol.,"- User is on Order page
+","1. User enters phone number with + symbol.
+2. User presses Tab key.",Valid: Number begins with +.,,+1234567890,,Entering a phone number beginning with a plus is accepted.,Entering a phone number beginning with a plus is accepted.,Entering a phone number beginning with a plus is accepted.,,,,,,,,,,,,,,,
+44,Verify that user must begin phone number with + symbol. ,"- User is on Order page.
+","1. User enters phone without + into the phone number field.
+2. User presses Tab key.",Invalid: Number doesn't begin with +.,,12345678901,,Entering a phone number beginning without a plus is rejected.,Entering a phone number beginning without a plus is accepted.,Entering a phone number beginning without a plus is accepted.,https://ben-bresky.atlassian.net/browse/S9T1-13?atlOrigin=eyJpIjoiY2M5NjRiMDFjYjNmNDdhMThmZWNiYmFiZmE5ZjAyN2YiLCJwIjoiaiJ9,,,,,,,,,,,,,,
+45,Verify that user cannot enter letters into the phone number field,"- User is on Order page.
+.","1. User enters letters into the phone number field.
+2. User presses Tab key.",Invalid: letters,,+abcdefghij,,Entering letters in the phone number field is rejected.,Entering letters in the phone number field is rejected.,Entering letters in the phone number field is rejected.,,,,,,,,,,,,,,,
+46,Verify that user cannot enter special characters into the phone number field,"- User is on Order page.
+","1. User enters special characters into the phone number field.
+2. User presses Tab key.",Invalid: special characters,,+!@#$%^&*!@,,Entering special characters in the phone number field is rejected.,Entering special characters in the phone number field is rejected.,Entering special characters in the phone number field is rejected.,,,,,,,,,,,,,,,
+47,Verify user can enter 10–12 characters in the phone number field.,"- User is on Order page.
+","1. User enters between 10–12  characters beginning with a + symbol into the phone number field.
+2. User presses Tab key.",Valid: Between 10–12 characters,"9, 10, 11, 12, 13 ",+12345678901(12),"+12345678(9)
++123456789(10)
++1234567890(11)
++12345678901(12)
++123456789012(13)",Entering between 10–12  characters in the phone number field is accepted.,"Entering 10 characters in the phone number field is rejected, but 11-12 is accepted.","Entering 10 characters in the phone number field is rejected, but 11-12 is accepted.",https://ben-bresky.atlassian.net/browse/S9T1-15?atlOrigin=eyJpIjoiZjQ4YzE3YTcxNmIxNGJjYzkxNGRkMzdjODFjMTA0ODUiLCJwIjoiaiJ9,,,,,,,,,,,,,,
+48,Verify user cannot enter more than 12 characters in the phone number field.,"- User is on Order page.
+","1. User enters more than 12 characters beginning with a + symbol into the phone number field.
+2. User presses Tab key or clicks enter.",Invalid: more than 12 characters,"12, 13, 14",+12345678901234(15),"+12345678901(12)
++123456789012(13)
++1234567890123(14)",Entering more than 12 characters in the phone number field is rejected.,Entering 13 characters in the phone number field is accepted but not more than 13.,Entering 13 characters in the phone number field is accepted but not more than 13..,https://ben-bresky.atlassian.net/browse/S9T1-14?atlOrigin=eyJpIjoiYzM4OTg4ZTVlNmZhNDE4OWI4MmM1YTA2MDI5YTdjYTEiLCJwIjoiaiJ9,,,,,,,,,,,,,,
+49,Verify user cannot enter less than 10 characters in the phone number field.,- User is on Order page.,"1. User enters less than 10 characters beginning with a + symbol into the phone number field.
+2. User presses Tab key or clicks enter.",Invalid: less than 10 characters,"0, 1, 8, 9, 10",+123456(7),"""""(0)
++(1)
++1234567(8)
++12345678(9)
++123456789(10)",Entering less than 10 characters in the phone number field is rejected,Entering less than 10 characters in the phone number field is rejected,Entering less than 10 characters in the phone number field is rejected,,,,,,,,,,,,,,,
+50,Verify user cannot enter spaces in the phone number field.,- User is on Order page,"1. User enters a space into the phone number field.
+2. User presses Tab key or clicks enter.",Invalid: space,,+12345 6789,,Entering a space in the phone number field is rejected,Entering a space in the phone number field is rejected,Entering a space in the phone number field is rejected,,,,,,,,,,,,,,,
+51,Verify user cannot enter non-Latin characters in the phone number field.,"- User is on Order pag
+","1. User enters non-Latin characters into the phone number field.
+2. User presses Tab key or clicks enter.",Invalid: non-Latin,,123?45?689+,,Entering a non-Latin characters in the phone number field is rejected,Entering a non-Latin characters in the phone number field is rejected,Entering a non-Latin characters in the phone number field is rejected,,,,,,,,,,,,,,,
+52,Verify user receives correct error message.,"- User is on Order page.
+","1. User enters invalid input in phone number field.
+2. User presses Tab key.",,,+12345 6789,,"The error text is ""Enter a valid phone number"" in red appears.
+","The error text ""Enter a valid number"" in red appears.","The error text ""Enter a valid number"" in red appears.",https://ben-bresky.atlassian.net/browse/S9T1-16?atlOrigin=eyJpIjoiZDgwZWFlYWQzYTVlNDE1ZGJlMmUwZDczZmQwYTk3NWEiLCJwIjoiaiJ9,,,,,,,,,,,,,,
+53,Verify that user cannot click Next button without entering phone number,"- User is on Order page.
+- All other fields except phone number are populated with valid data.","1. Phone number field is left blank.
+2. User clicks ""Next"" button.",,,,,Clicking Next button without entering phone number is rejected.,Clicking Next button without entering phone number is rejected.,Clicking Next button without entering phone number is rejected.,,,,,,,,,,,,,,,
